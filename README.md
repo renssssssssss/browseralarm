@@ -4,4 +4,4 @@ webページ起動機能付きのアラームです。
 
 こちらからご利用いただけます。お仕事開始時、ソシャゲ起動時などにお使いください。
 
-https://renssssssssss.github.io/alarm/
+https://renssssssssss.github.io/browseralarm/
